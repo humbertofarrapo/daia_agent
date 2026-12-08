@@ -8,7 +8,7 @@
       "type": "@n8n/n8n-nodes-langchain.chatTrigger",
       "typeVersion": 1.1,
       "position": [
-        -1320,
+        -1600,
         560
       ],
       "id": "469ef710-61f9-4d52-8747-0e6609f25cea",
@@ -24,7 +24,7 @@
       "type": "@n8n/n8n-nodes-langchain.agent",
       "typeVersion": 2,
       "position": [
-        -1068,
+        -1348,
         560
       ],
       "id": "39241b2e-790c-49b2-8177-cba3a70031a7",
@@ -43,7 +43,7 @@
       "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
       "typeVersion": 1.2,
       "position": [
-        -1100,
+        -1380,
         780
       ],
       "id": "3c0380cc-4b80-4d38-8858-089ec1028d78",
@@ -62,7 +62,7 @@
       "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
       "typeVersion": 1.3,
       "position": [
-        -980,
+        -1260,
         780
       ],
       "id": "a960926b-d0e3-435c-9a0b-5d5bb28752b0",
@@ -89,7 +89,7 @@
       "type": "n8n-nodes-base.github",
       "typeVersion": 1.1,
       "position": [
-        -1100,
+        -1380,
         0
       ],
       "id": "ea4e3044-51aa-4240-8ee4-6b54722a6c58",
@@ -107,7 +107,7 @@
       "type": "n8n-nodes-base.manualTrigger",
       "typeVersion": 1,
       "position": [
-        -1320,
+        -1600,
         0
       ],
       "id": "c2034006-af52-40d7-aab9-a46c8f2445d3",
@@ -122,7 +122,7 @@
       "type": "@n8n/n8n-nodes-langchain.embeddingsOpenAi",
       "typeVersion": 1.2,
       "position": [
-        -772,
+        -1052,
         980
       ],
       "id": "5d74930b-1419-4507-8efa-b54571254d18",
@@ -141,7 +141,7 @@
       "type": "@n8n/n8n-nodes-langchain.embeddingsOpenAi",
       "typeVersion": 1.2,
       "position": [
-        -412,
+        -692,
         220
       ],
       "id": "9dfd4a57-bc93-478d-84e3-a4d401f383e4",
@@ -171,7 +171,7 @@
       "type": "@n8n/n8n-nodes-langchain.documentDefaultDataLoader",
       "typeVersion": 1.1,
       "position": [
-        -292,
+        -572,
         220
       ],
       "id": "3bbe2cc2-318d-4292-91a6-24701c4742f8",
@@ -184,7 +184,7 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        -880,
+        -1160,
         0
       ],
       "id": "1a7a3a4e-b487-4eb1-b9e5-4c062c2803b2",
@@ -205,7 +205,7 @@
       "type": "@n8n/n8n-nodes-langchain.vectorStoreSupabase",
       "typeVersion": 1.3,
       "position": [
-        -440,
+        -720,
         0
       ],
       "id": "4775efab-290b-4673-aa09-50b76240484e",
@@ -235,7 +235,7 @@
       "type": "@n8n/n8n-nodes-langchain.vectorStoreSupabase",
       "typeVersion": 1.3,
       "position": [
-        -860,
+        -1140,
         782.5
       ],
       "id": "56331d6e-d178-4cfa-bf63-47a71927676d",
@@ -254,11 +254,37 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        -660,
+        -940,
         0
       ],
       "id": "09bfea16-f42d-4df2-9059-d6991e95072f",
       "name": "Chunk"
+    },
+    {
+      "parameters": {
+        "content": "## Base de dados \n**https://github.com/humbertofarrapo/daia_agent/blob/main/filmes.json**\n"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -1600,
+        240
+      ],
+      "id": "dc1a4c61-387c-4c15-8127-a6132915ebe6",
+      "name": "Sticky Note"
+    },
+    {
+      "parameters": {
+        "content": "## Agente\n**https://moviebk.vercel.app/**"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -1320,
+        240
+      ],
+      "id": "e6316009-7ae3-497b-8843-7dc25782075d",
+      "name": "Sticky Note1"
     }
   ],
   "pinData": {},
@@ -389,7 +415,7 @@
   "settings": {
     "executionOrder": "v1"
   },
-  "versionId": "3a38b9a3-0526-4270-95e0-9f20de39fba2",
+  "versionId": "cecf0e3c-d7cc-4ea0-9850-a9d0a34bf482",
   "meta": {
     "templateCredsSetupCompleted": true,
     "instanceId": "2ef09b3ff7c0d13f07784f5a16ad0714adec809b2e8496f0ab7a6deb36f32a14"
